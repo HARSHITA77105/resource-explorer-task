@@ -1,0 +1,44 @@
+.MuiDropzonePreviewList-root {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important; /* Hide vertical overflow */
+    margin-top: 0px !important;
+    /* margin-bottom: 10px !important; */
+    z-index: 1000 !important;
+    /* background-color: cornflowerblue !important; */
+    margin-left: 1px !important;
+  }
+  
+  .MuiDropzonePreviewList-image {
+    min-width: 150px !important;
+    /* height: 500px !important; */
+  }
+  
+  .css-r1hick-MuiGrid-root>.MuiGrid-item{
+    padding-top: 0 !important;
+    padding-left: 0 !important;
+    margin: 1rem .5rem !important;
+  }
+  
+  .MuiDropzonePreviewList-removeButton {
+    position: absolute !important;
+    background-color: transparent !important;
+    background-blend-mode: lighten;
+    top: -14px !important;
+    right: 4px !important;
+    width: 1px !important;
+    height: 1px !important;
+    color: #a01616 !important;
+    border-radius: 40% !important;
+    cursor: pointer !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    font-size: 5px !important;
+  }
+  
+  .css-1lyp6k4-MuiTypography-root {
+    display: none !important;
+  }
+  
